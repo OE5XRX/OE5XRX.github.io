@@ -55,7 +55,7 @@ Für die Remote-Stationen betreiben wir eine eigene Plattform, den station-manag
 
 ### Was wir nicht speichern
 
-- **Audio:** Was du hörst oder sendest, wird nicht aufgezeichnet. Von SSTV speichern wir nur die dekodierten Bilder und für eine Sendung kurz die daraus erzeugte Audiodatei (siehe unten).
+- **Audio:** Was du hörst oder sendest, wird grundsätzlich nicht aufgezeichnet. Von SSTV speichern wir nur die dekodierten Bilder, für eine Sendung kurz die daraus erzeugte Audiodatei und, nur auf Anforderung eines Admins, einen Diagnose-Mitschnitt des Empfangs (siehe unten).
 - **Terminal-Inhalte:** Von einer Terminal-Sitzung speichern wir nur, wer sie wann geöffnet hat, nicht was darin eingegeben oder angezeigt wurde.
 
 ### Logins und Sitzungen
@@ -75,6 +75,7 @@ Unsere Stationen empfangen APRS-Aussendungen auf Funk, auch von Funkamateuren, d
 - **Gesendet ist öffentlich:** Was du per SSTV sendest, kann jeder mit einem passenden Empfänger mitempfangen. Sende nur Bilder, die öffentlich sein dürfen.
 - **Wer sieht es:** Mitglieder und Beitrittswerber, die die Station im station-manager sehen. Deine eigenen gesendeten Bilder kannst du selbst löschen; Mitglieder, die Stationen verwalten (Staff), und die Admins können alle Bilder einer Station löschen.
 - **Wie lange:** 90 Tage, dann werden Bild und Angaben automatisch gelöscht. Die Frist können die Admins anpassen. Ein Foto, das du für eine Sendung hochlädst, aber nicht sendest, halten wir höchstens 1 Stunde für die Vorschau vor und löschen es dann. Für eine SSTV-Sendung erzeugen wir aus dem Bild kurz eine Audiodatei, die die Station herunterlädt; sie wird nach der Sendung oder einem Abbruch gelöscht, spätestens nach 2 Stunden.
+- **Diagnose-Mitschnitt:** Treten beim SSTV-Empfang Probleme auf, kann ein Admin während eines laufenden Empfangs einen Diagnose-Mitschnitt anfordern. Dann speichern wir die letzten höchstens 3 Minuten des Empfangsaudios der Station als Audiodatei, also nur, was der Empfänger gehört hat, nie dein Mikrofon, zusammen mit Zeitpunkt, dem anfordernden Admin und einer optionalen Notiz. Die Station hält dafür während eines Empfangs laufend nur die letzten 3 Minuten im Arbeitsspeicher; ohne Anforderung wird nichts gespeichert. Der Mitschnitt dient nur der Fehlersuche, nur die Admins können ihn abrufen, und er wird nach 14 Tagen automatisch gelöscht. Rechtsgrundlage ist unser berechtigtes Interesse an einem störungsfreien Betrieb der Vereinsstationen (Art. 6 Abs. 1 lit. f DSGVO).
 
 ### Benachrichtigungen
 
@@ -118,4 +119,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 2, gültig ab 26. November 2026.
+Version 3, gültig ab 3. Dezember 2026.
