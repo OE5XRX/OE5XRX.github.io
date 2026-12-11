@@ -10,12 +10,14 @@ description: Bringup und Test-Board für die OE5XRX-Hardware-Module — Standalo
 <table>
   <tr><th>Top</th><th>Bottom</th></tr>
   <tr>
-    <td><img src="DeviceTester-3D_top.png?dummy=" alt="top" /></td>
-    <td><img src="DeviceTester-3D_bottom.png?dummy=" alt="bottom" /></td>
+    <td><img src="default/DeviceTester-3D_top.png?dummy=" alt="top" /></td>
+    <td><img src="default/DeviceTester-3D_bottom.png?dummy=" alt="bottom" /></td>
   </tr>
 </table>
 
 ## Übersicht
+
+> **Varianten:** Dieser Text beschreibt die Standard-Variante. Bei der Variante **Slot** (Betrieb im Gehäuse-Slot) sind J201–J203, C201, R201–R203 und D201 nicht bestückt — siehe [Downloads](#daten).
 
 Universelles Bringup- und Test-Board für alle OE5XRX-Hardware-Module. Es hat zwei voneinander unabhängige Steckverbinder-Seiten und kombiniert sie mit USB-C-PC-Anschlüssen, einer +12V-Schraubterminal-Quelle und einem 4-Pin-Flash-Header für CM4-rpiboot:
 
@@ -137,9 +139,24 @@ Nach Bestückung:
 
 ## Daten
 
-- [Schaltplan](DeviceTester-schematic.pdf)
-- [BOM](DeviceTester-bom.html)
-- [iBOM](DeviceTester-ibom.html)
-- [JLCPCB fabrication & stencil](JLCPCB/DeviceTester-_JLCPCB_compress.zip)
-- [JLCPCB Bom](JLCPCB/DeviceTester_bom_jlc.csv)
-- [JLCPCB Pick&Place](JLCPCB/DeviceTester_cpl_jlc.csv)
+Das Board gibt es in zwei Varianten (KiCad Design Variants), jeweils mit eigenem Export.
+
+### Standard
+
+- [Schaltplan](default/DeviceTester-schematic.pdf)
+- [BOM](default/DeviceTester-bom.html)
+- [iBOM](default/DeviceTester-ibom.html)
+- [STEP (3D)](default/DeviceTester-3D.step)
+- [JLCPCB fabrication & stencil](default/JLCPCB/DeviceTester-_JLCPCB_compress.zip)
+- [JLCPCB Bom](default/JLCPCB/DeviceTester_bom_jlc.csv)
+- [JLCPCB Pick&Place](default/JLCPCB/DeviceTester_cpl_jlc.csv)
+
+### Slot (Betrieb im Gehäuse-Slot, J201–J203/C201/R201–R203/D201 nicht bestückt)
+
+- [Schaltplan](Slot/DeviceTester-Slot-schematic.pdf)
+- [BOM](Slot/DeviceTester-Slot-bom.html)
+- [iBOM](Slot/DeviceTester-Slot-ibom.html)
+- [STEP (3D)](Slot/DeviceTester-Slot-3D.step)
+- [JLCPCB fabrication & stencil](Slot/JLCPCB/DeviceTester-Slot-_JLCPCB_compress.zip)
+- [JLCPCB Bom](Slot/JLCPCB/DeviceTester-Slot_bom_jlc.csv)
+- [JLCPCB Pick&Place](Slot/JLCPCB/DeviceTester-Slot_cpl_jlc.csv)
