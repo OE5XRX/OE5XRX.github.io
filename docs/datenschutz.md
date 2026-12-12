@@ -28,8 +28,8 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 - **Wozu:** um die Mitgliedschaft zu führen, Beiträge vorzuschreiben und einzuheben, zu mahnen und dich zu informieren.
 - **Rechtsgrundlage:** Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Für die Buchhaltung die gesetzliche Aufbewahrungspflicht (Art. 6 Abs. 1 lit. c DSGVO, § 132 BAO).
 - **Wer sieht es:** die Kassiere, der Obmann und sein Stellvertreter sowie die Rechnungsprüfer, jeweils für ihre Aufgabe im Verein. Technisch haben auch die Admins Zugriff, die den Server betreuen.
-- **Mitgliederbereich:** Du selbst siehst in der Vereinsverwaltung deine Daten und Beiträge, lädst Mitglieds- und Zahlungsbestätigungen herunter, kannst Adresse, Telefon und E-Mail-Adresse ändern, deinen Austritt erklären und alle deine Daten exportieren.
-- **Sperre:** Ist ein Beitrag nach der Zahlungserinnerung noch offen, wirst du mit der 1. Mahnung in der Vereinsverwaltung gesperrt. Du siehst dort dann nur noch den offenen Betrag, den Zahlungs-QR-Code und den Kontakt zum Kassier. Sobald der Beitrag bezahlt ist, wird die Sperre automatisch aufgehoben.
+- **Mitgliederbereich:** Du selbst siehst in der Vereinsverwaltung deine Daten und Beiträge, lädst Mitglieds- und Zahlungsbestätigungen herunter, kannst Adresse, Telefon und E-Mail-Adresse ändern, deinen Austritt erklären und deine Daten exportieren. Eine vollständige Auskunft, etwa mit den internen Notizen des Vorstands, bekommst du auf Anfrage an [info@oe5xrx.org](mailto:info@oe5xrx.org).
+- **Sperre:** Ist ein Beitrag nach der Zahlungserinnerung noch offen, wirst du mit der 1. Mahnung in der Vereinsverwaltung gesperrt. Du siehst dort dann nur noch den offenen Betrag, den Zahlungs-QR-Code und den Kontakt zum Kassier; Austritt erklären und Datenexport bleiben möglich. Sobald der Beitrag bezahlt ist, wird die Sperre automatisch aufgehoben.
 - **Wie lange:** solange du Mitglied bist. Nach dem Austritt bewahren wir deine Mitglieds- und Beitragsdaten noch 7 Jahre auf, weil das Gesetz (BAO) es verlangt. Danach werden sie automatisch anonymisiert: Name, Kontaktdaten, Geburtsdatum und die PDFs werden entfernt, die Beträge bleiben ohne Bezug zu dir in der Buchhaltung.
 
 ### Bankumsätze
@@ -38,13 +38,13 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 - **Wozu:** um Zahlungen den Beiträgen zuzuordnen. Ist dein Beitrag bezahlt, bekommst du eine Zahlungsbestätigung.
 - **Rechtsgrundlage:** Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO) und die gesetzliche Aufzeichnungspflicht (Art. 6 Abs. 1 lit. c DSGVO, § 132 BAO).
 - **Wer sieht es:** die Kassiere, der Obmann und sein Stellvertreter sowie die Rechnungsprüfer.
-- **Wie lange:** Wird ein Mitglied anonymisiert, entfernen wir auch Name, IBAN und Verwendungszweck seiner Zahlungen. Die übrigen Umsätze sind Buchhaltungsunterlagen des Vereins und bleiben mindestens 7 Jahre (BAO).
+- **Wie lange:** Wird ein Mitglied anonymisiert, entfernen wir auch Name, IBAN und Verwendungszweck seiner Zahlungen. Die übrigen Umsätze sind Buchhaltungsunterlagen des Vereins; wir bewahren sie 7 Jahre auf (BAO) und löschen sie danach.
 
 ### Beitrittsformular
 
-- **Was:** Wenn du unter [verein.oe5xrx.org/beitritt](https://verein.oe5xrx.org/beitritt) Mitglied werden willst, speichern wir deine Angaben: Name, Rufzeichen (oder dass du noch keines hast), E-Mail-Adresse, Adresse, Telefon (freiwillig), Geburtsdatum, gewünschte Mitgliedsart und was du beitragen möchtest.
+- **Was:** Wenn du unter [verein.oe5xrx.org/beitritt](https://verein.oe5xrx.org/beitritt/) Mitglied werden willst, speichern wir deine Angaben: Name, Rufzeichen (oder dass du noch keines hast), E-Mail-Adresse, Adresse, Telefon (freiwillig), Geburtsdatum, gewünschte Mitgliedsart und was du beitragen möchtest.
 - **Wozu:** um über deinen Beitritt zu entscheiden (Art. 6 Abs. 1 lit. b DSGVO, vorvertragliche Maßnahmen). Zuerst bekommst du eine E-Mail mit einem Bestätigungslink, der 7 Tage gilt; erst nach der Bestätigung sieht der Vorstand deinen Antrag.
-- **Spam-Schutz:** Das Formular schützen wir mit Cloudflare Turnstile (Cloudflare, Inc., USA). Dein Browser lädt dafür einen Baustein von Cloudflare, und unser Server lässt das Ergebnis von Cloudflare prüfen; dabei sieht Cloudflare deine IP-Adresse und technische Merkmale deines Browsers. Turnstile setzt keine Tracking-Cookies. Zusätzlich begrenzen wir, wie oft ein Antrag abgeschickt werden kann; dafür speichern wir deine IP-Adresse und E-Mail-Adresse nur als nicht umkehrbaren Hashwert und nur so lange, wie die Begrenzung läuft. Rechtsgrundlage ist unser berechtigtes Interesse am Schutz vor Spam und Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).
+- **Spam-Schutz:** Das Formular schützen wir mit Cloudflare Turnstile (Cloudflare, Inc., USA). Dein Browser lädt dafür einen Baustein von Cloudflare, und unser Server lässt das Ergebnis von Cloudflare prüfen; dabei sieht Cloudflare deine IP-Adresse und technische Merkmale deines Browsers. Turnstile setzt keine Tracking-Cookies. Zusätzlich begrenzen wir, wie oft ein Antrag abgeschickt werden kann; dafür speichern wir deine IP-Adresse und E-Mail-Adresse nur als nicht umkehrbaren Hashwert. Die Zähler löschen wir, sobald die Begrenzung abgelaufen ist; der Hashwert deiner IP-Adresse bleibt beim Antrag, bis du aufgenommen wirst oder der Antrag gelöscht wird. Rechtsgrundlage ist unser berechtigtes Interesse am Schutz vor Spam und Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).
 - **Wie lange:** Wirst du aufgenommen, übernehmen wir deine Angaben in die Mitgliederverwaltung (siehe oben). Unbestätigte Anträge löschen wir 6 Monate nach Eingang, abgelehnte 6 Monate nach der Entscheidung.
 
 ### E-Mails
@@ -108,18 +108,18 @@ Unsere Stationen empfangen APRS-Aussendungen auf Funk, auch von Funkamateuren, d
 
 ### Hosting und Backups
 
-- **Server:** station-manager und Vereinsverwaltung laufen bei Hetzner Online GmbH, Rechenzentrum Nürnberg, Deutschland. Hetzner ist unser Auftragsverarbeiter.
-- **Verbindung:** Aufrufe von remote.oe5xrx.org und verein.oe5xrx.org laufen über Cloudflare, das die verschlüsselte Verbindung entgegennimmt und an unseren Server weiterreicht. Dabei sieht Cloudflare deine IP-Adresse und die übertragenen Daten; Cloudflare ist dafür unser Auftragsverarbeiter.
+- **Server:** station-manager, Vereinsverwaltung und InvenTree laufen bei Hetzner Online GmbH, Rechenzentrum Nürnberg, Deutschland. Hetzner ist unser Auftragsverarbeiter.
+- **Verbindung:** Aufrufe von remote.oe5xrx.org, sso.oe5xrx.org (gemeinsamer Login), verein.oe5xrx.org und parts.oe5xrx.org (InvenTree) laufen über Cloudflare, das die verschlüsselte Verbindung entgegennimmt und an unseren Server weiterreicht. Dabei sieht Cloudflare deine IP-Adresse und die übertragenen Daten; Cloudflare ist dafür unser Auftragsverarbeiter.
 - **Backups:** Wir sichern die Daten verschlüsselt (restic). Der Schlüssel bleibt bei uns. Gespeichert werden die Backups bei Cloudflare R2 mit Speicherort in der EU; Cloudflare ist dafür unser Auftragsverarbeiter. Wir heben sie ca. 12 Monate auf und verwenden sie nur, um nach einem Ausfall Daten wiederherzustellen. Gelöschte Daten können deshalb noch bis zu ca. 12 Monate in einem Backup stehen.
 - **Externe Bausteine:** Einige Programmbibliotheken der Oberfläche (htmx, Alpine.js, xterm.js) lädt dein Browser vom Dienst jsDelivr, die Kartenkacheln der APRS-Karte von OpenStreetMap. Dabei sehen diese Dienste deine IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse an einer funktionierenden Oberfläche (Art. 6 Abs. 1 lit. f DSGVO).
 
 ## 5. Gemeinsamer Login für Vereins-Apps
 
-Mit deinem Konto auf remote.oe5xrx.org meldest du dich auch bei anderen Vereins-Apps an, etwa bei der Vereinsverwaltung (siehe Abschnitt 2), der Bauteil-Verwaltung (InvenTree) oder dem internen Vereins-Web. Meldest du dich dort an, gibt der station-manager an diese App weiter: dein Rufzeichen, deinen Namen, deine E-Mail-Adresse, deine Sprache und deine Gruppen (Mitgliedsstufe, Stations- und Regionszuweisungen sowie weitere Vereinsgruppen). Die App braucht das, um dich zu erkennen und dir die passenden Rechte zu geben. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Die App legt dafür ein eigenes Konto für dich an; beim Austritt wird auch dieses Konto gelöscht. Ausnahme ist die Vereinsverwaltung: Deine Mitglieds- und Beitragsdaten bleiben dort nach dem Austritt noch 7 Jahre (siehe Abschnitt 2). In der Vereinsverwaltung siehst du nur etwas, wenn der Vorstand deinen Login mit deinem Mitgliedseintrag verknüpft hat. Auch diese Logins landen im Protokoll (12 Monate, IP 90 Tage).
+Mit deinem Konto auf remote.oe5xrx.org meldest du dich auch bei anderen Vereins-Apps an, etwa bei der Vereinsverwaltung (siehe Abschnitt 2), der Bauteil-Verwaltung (InvenTree) oder dem internen Vereins-Web. Meldest du dich dort an, gibt der station-manager an diese App weiter: dein Rufzeichen, deinen Namen, deine E-Mail-Adresse, deine Sprache und deine Gruppen (Mitgliedsstufe, Stations- und Regionszuweisungen sowie weitere Vereinsgruppen). Die App braucht das, um dich zu erkennen und dir die passenden Rechte zu geben. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Die App legt dafür ein eigenes Konto für dich an; beim Austritt wird auch dieses Konto gelöscht. Ausnahme ist die Vereinsverwaltung: Dein Konto dort und deine Mitglieds- und Beitragsdaten bleiben nach dem Austritt noch 7 Jahre (siehe Abschnitt 2). In der Vereinsverwaltung siehst du nur etwas, wenn der Vorstand deinen Login mit deinem Mitgliedseintrag verknüpft hat. Auch diese Logins landen im Protokoll (12 Monate, IP 90 Tage).
 
 ## 6. Austritt
 
-Trittst du aus dem Verein aus, gilt:
+Trittst du aus dem Verein aus, gilt ab dem Tag, an dem dein Austritt wirksam wird (den Tag zeigt dir die Vereinsverwaltung, wenn du den Austritt dort erklärst):
 
 1. **Sofort:** Dein Konto wird gesperrt, alle Sitzungen werden beendet. Wir löschen dein Profil: E-Mail, Name, Adresse, Telefon, Koordinaten, Locator, Bild, Kurzbeschreibung, QRZ-Link, Push-Abos und Stations-Zuweisungen. **Nur dein Rufzeichen bleibt**, damit das Betriebsprotokoll für eine eventuelle Anfrage der Fernmeldebehörde noch zuordenbar ist.
 2. **Nach 12 Monaten:** Auch der Rest wird endgültig gelöscht. Inhalte, die du für den Verein erstellt hast, z. B. Einträge im Stations-Logbuch oder Fotos, bleiben erhalten; der Verweis auf dich wird entfernt.
@@ -136,7 +136,7 @@ GitHub, Cloudflare (Verbindung zu unseren Apps, Backups, E-Mail-Weiterleitung un
 
 ## 8. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Deine Daten aus der Vereinsverwaltung kannst du im Mitgliederbereich jederzeit selbst ansehen und exportieren. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org).
+Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich ansehen und exportieren.
 
 Nicht sofort löschen können wir, was wir gesetzlich aufbewahren müssen (Buchhaltung, 7 Jahre) oder für den Nachweis gegenüber der Fernmeldebehörde weiter brauchen (Betriebsprotokoll, 12 Monate).
 
