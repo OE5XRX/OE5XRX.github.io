@@ -146,4 +146,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 4, gültig ab XX. Dezember 2026.
+Version 4, gültig ab 13. Dezember 2026.
