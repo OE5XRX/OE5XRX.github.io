@@ -23,7 +23,7 @@ Unser Vorstand bildet sich wie folgt:
 Wir suchen aktive Mitglieder die im Verein etwas bewegen wollen.
 Egal ob Hardware- oder Software-Entwicklung, Standorte auskundschaften, Aufbau von neuen Stationen oder die Wartung von bereits bestehenden Stationen. Jeder wird dringend benötigt!
 
-Bitte fülle [dieses Formular](https://formular.vereinsplaner.com/1b0e08d1-4f26-4b39-b9c6-3a3ea465c499) aus, wir melden uns verlässlich wieder bei dir!
+Bitte fülle [dieses Formular](https://verein.oe5xrx.org/beitritt) aus, wir melden uns verlässlich wieder bei dir!
 
 Eine Doppelmitgliedschaft bei einem anderen Vereins des ÖVSVs wird gerne gesehen, ist jedoch nicht dringend von Nöten.
 
