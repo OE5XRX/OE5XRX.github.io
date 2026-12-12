@@ -20,14 +20,14 @@ Fragen, Auskunftswünsche oder Löschanträge schickst du formlos per E-Mail an 
 
 ## 2. Mitgliederverwaltung (verein.oe5xrx.org)
 
-Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltung auf [verein.oe5xrx.org](https://verein.oe5xrx.org). Sie läuft auf unserem Server, zusammen mit dem station-manager (siehe [Hosting und Backups](#hosting-und-backups)). Du meldest dich dort mit dem gemeinsamen Login an (siehe Abschnitt 5).
+Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltung auf [verein.oe5xrx.org](https://verein.oe5xrx.org). Sie läuft auf unserem Server, zusammen mit dem station-manager (siehe [Hosting und Backups](#hosting-und-backups)). Du meldest dich dort mit dem gemeinsamen Login an (siehe Abschnitt 5). Bisher haben wir dafür [Vereinsplaner](https://www.vereinsplaner.com) als Auftragsverarbeiter genutzt; bis zum Ende dieses Abos am 7. Jänner 2027 liegen die Daten noch zusätzlich dort und werden danach gelöscht.
 
 ### Mitglieds- und Beitragsdaten
 
 - **Was:** Name, Titel, Rufzeichen bzw. SWL-Kennung, Adresse, E-Mail-Adresse, Telefon, Geburtsdatum, Mitgliedsart, Eintritt und Austritt, Vorstandsfunktionen und interne Notizen des Vorstands. Dazu deine Beitragsforderungen mit Zahlungsstand, Mahnstufen und Sperrstatus sowie die Dokumente, die wir dir schicken (Zahlungsaufforderung, Mahnung, Bestätigung, jeweils als PDF). Jede Änderung wird protokolliert: wer, wann, vorher und nachher.
 - **Wozu:** um die Mitgliedschaft zu führen, Beiträge vorzuschreiben und einzuheben, zu mahnen und dich zu informieren.
 - **Rechtsgrundlage:** Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Für die Buchhaltung die gesetzliche Aufbewahrungspflicht (Art. 6 Abs. 1 lit. c DSGVO, § 132 BAO).
-- **Wer sieht es:** die Kassiere, der Obmann und sein Stellvertreter sowie die Rechnungsprüfer, jeweils für ihre Aufgabe im Verein. Technisch haben auch die Admins Zugriff, die den Server betreuen.
+- **Wer sieht es:** die Kassiere, der Obmann und sein Stellvertreter sowie die Rechnungsprüfer (ohne die internen Notizen), jeweils für ihre Aufgabe im Verein. Technisch haben auch die Admins Zugriff, die den Server betreuen.
 - **Mitgliederbereich:** Du selbst siehst in der Vereinsverwaltung deine Daten und Beiträge, lädst Mitglieds- und Zahlungsbestätigungen herunter, kannst Adresse, Telefon und E-Mail-Adresse ändern, deinen Austritt erklären und deine Daten exportieren. Eine vollständige Auskunft, etwa mit den internen Notizen des Vorstands, bekommst du auf Anfrage an [info@oe5xrx.org](mailto:info@oe5xrx.org).
 - **Sperre:** Ist ein Beitrag nach der Zahlungserinnerung noch offen, wirst du mit der 1. Mahnung in der Vereinsverwaltung gesperrt. Du siehst dort dann nur noch den offenen Betrag, den Zahlungs-QR-Code und den Kontakt zum Kassier; Austritt erklären und Datenexport bleiben möglich. Sobald der Beitrag bezahlt ist, wird die Sperre automatisch aufgehoben.
 - **Wie lange:** solange du Mitglied bist. Nach dem Austritt bewahren wir deine Mitglieds- und Beitragsdaten noch 7 Jahre auf, weil das Gesetz (BAO) es verlangt. Danach werden sie automatisch anonymisiert: Name, Kontaktdaten, Geburtsdatum und die PDFs werden entfernt, die Beträge bleiben ohne Bezug zu dir in der Buchhaltung.
