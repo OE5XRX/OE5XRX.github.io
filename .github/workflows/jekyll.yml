@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Test Termine-Baustein
         # Node ist auf dem Runner vorinstalliert; die Tests brauchen keine Pakete.
-        run: node --test tests/
+        run: node --test tests/termine.test.js
       - name: Apply OE5XRX brand layer
         uses: OE5XRX/branding/.github/actions/apply-brand@v0.2.5
       - name: Setup Ruby
