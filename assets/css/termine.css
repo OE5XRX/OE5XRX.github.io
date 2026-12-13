@@ -1,0 +1,105 @@
+/* "Nächste Termine" auf der Startseite.
+   Farben kommen aus dem Theme (hell/dunkel): nur currentColor, Deckkraft und
+   halbtransparente Linien, keine festen Farbwerte. */
+
+.termine {
+  margin: 0.75rem 0 0.5rem;
+}
+
+.termine .termine__list {
+  display: grid;
+  grid-template-columns: fit-content(19rem) 1fr;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.termine__list > .termine__item {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: 13.5rem 1fr;
+  column-gap: 1.25rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.6rem 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+/* Alle Zeilen teilen sich die Spalten der Liste, damit die Titel fluchten. */
+@supports (grid-template-columns: subgrid) {
+  .termine__list > .termine__item {
+    grid-template-columns: subgrid;
+  }
+}
+
+.termine__list > .termine__item::before {
+  content: none;
+}
+
+.termine__list > .termine__item:last-child {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+.termine__when {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.termine__body {
+  min-width: 0;
+}
+
+.termine__title,
+.termine__where,
+.termine__note {
+  margin: 0;
+}
+
+.termine__title {
+  overflow-wrap: anywhere;
+}
+
+.termine__where {
+  font-size: 0.875em;
+  opacity: 0.75;
+  margin-top: 0.1rem;
+}
+
+.termine__item--cancelled .termine__when,
+.termine__item--cancelled .termine__where,
+.termine__item--cancelled s {
+  opacity: 0.65;
+}
+
+.termine__item--cancelled s a {
+  text-decoration: inherit;
+}
+
+.termine__badge {
+  display: inline-block;
+  padding: 0 0.4em;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 0.75em;
+  font-weight: 600;
+  line-height: 1.5;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+}
+
+.termine__note {
+  opacity: 0.85;
+}
+
+.termine__alle {
+  margin-top: 0.5rem;
+  font-size: 0.875em;
+}
+
+@media (max-width: 31.25rem) {
+  .termine .termine__list,
+  .termine__list > .termine__item {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+}

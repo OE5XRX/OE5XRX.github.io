@@ -23,6 +23,7 @@ exclude:
   - docs/superpowers
   - README.md
   - LICENSE
+  - tests
   - .sass-cache
   - .jekyll-cache
   - gemfiles

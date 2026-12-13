@@ -15,6 +15,10 @@ Stand: November 2026
 - Mitglieder testen die Station im Browser auf [remote.oe5xrx.org](https://remote.oe5xrx.org); senden darf, wer die Einführungs-Schulung erledigt hat.
 - Das zweite FM-Modul für 70 cm bauen wir bis Ende 2026.
 
+## Nächste Termine
+
+{% include termine_baustein.html %}
+
 ## Einstiege
 
 - **Mitmachen:** Infos für Mitglieder und Interessierte findest du unter [Mitglieder](docs/mitglieder).
