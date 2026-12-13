@@ -156,4 +156,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 5, gültig ab XX. Dezember 2026.
+Version 5, gültig ab 13. Dezember 2026.
