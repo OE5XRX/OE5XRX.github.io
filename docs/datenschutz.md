@@ -136,7 +136,7 @@ GitHub, Cloudflare (Verbindung zu unseren Apps, Backups, E-Mail-Weiterleitung un
 
 ## 8. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich ansehen und exportieren.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist und dein Login mit deinem Mitgliedsdatensatz verknüpft ist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich exportieren; der Export bleibt auch bei einer Sperre wegen Zahlungsrückstand möglich.
 
 Nicht sofort löschen können wir, was wir gesetzlich aufbewahren müssen (Buchhaltung, 7 Jahre) oder für den Nachweis gegenüber der Fernmeldebehörde weiter brauchen (Betriebsprotokoll, 12 Monate).
 
