@@ -8,10 +8,16 @@ description: FM-Schmalband-Transceiver für 2 m (VHF) oder 70 cm (UHF) auf Basis
 # FM Transceiver PCB
 
 <table>
-  <tr><th>Top</th><th>Bottom</th></tr>
+  <tr><th></th><th>2 m (SA818V)</th><th>70 cm (SA818U)</th></tr>
   <tr>
-    <td><img src="FMTransceiver-3D_top.png?dummy=" alt="top" /></td>
-    <td><img src="FMTransceiver-3D_bottom.png?dummy=" alt="bottom" /></td>
+    <th>Top</th>
+    <td><img src="2m/FMTransceiver-2m-3D_top.png?dummy=" alt="2 m top" /></td>
+    <td><img src="70cm/FMTransceiver-70cm-3D_top.png?dummy=" alt="70 cm top" /></td>
+  </tr>
+  <tr>
+    <th>Bottom</th>
+    <td><img src="2m/FMTransceiver-2m-3D_bottom.png?dummy=" alt="2 m bottom" /></td>
+    <td><img src="70cm/FMTransceiver-70cm-3D_bottom.png?dummy=" alt="70 cm bottom" /></td>
   </tr>
 </table>
 
@@ -195,9 +201,24 @@ Nach Bestückung (mit Bus + CM4 verbunden):
 
 ## Daten
 
-- [Schaltplan](FMTransceiver-schematic.pdf)
-- [BOM](FMTransceiver-bom.html)
-- [iBOM](FMTransceiver-ibom.html)
-- [JLCPCB fabrication & stencil](JLCPCB/FMTransceiver-_JLCPCB_compress.zip)
-- [JLCPCB Bom](JLCPCB/FMTransceiver_bom_jlc.csv)
-- [JLCPCB Pick&Place](JLCPCB/FMTransceiver_cpl_jlc.csv)
+Das Design hat zwei KiCad-Varianten mit identischer Leiterplatte, die sich nur in der Bestückung unterscheiden: **2m** = `SA818V` + `LFCN-180`, **70cm** = `SA818U` + `LFCN-490`. Jede Variante hat eigene Schaltplan-, BOM- und Fertigungsdaten.
+
+### 2 m (SA818V + LFCN-180)
+
+- [Schaltplan](2m/FMTransceiver-2m-schematic.pdf)
+- [BOM](2m/FMTransceiver-2m-bom.html)
+- [iBOM](2m/FMTransceiver-2m-ibom.html)
+- [3D-Modell (STEP)](2m/FMTransceiver-2m-3D.step)
+- [JLCPCB fabrication & stencil](2m/JLCPCB/FMTransceiver-2m-_JLCPCB_compress.zip)
+- [JLCPCB Bom](2m/JLCPCB/FMTransceiver-2m_bom_jlc.csv)
+- [JLCPCB Pick&Place](2m/JLCPCB/FMTransceiver-2m_cpl_jlc.csv)
+
+### 70 cm (SA818U + LFCN-490)
+
+- [Schaltplan](70cm/FMTransceiver-70cm-schematic.pdf)
+- [BOM](70cm/FMTransceiver-70cm-bom.html)
+- [iBOM](70cm/FMTransceiver-70cm-ibom.html)
+- [3D-Modell (STEP)](70cm/FMTransceiver-70cm-3D.step)
+- [JLCPCB fabrication & stencil](70cm/JLCPCB/FMTransceiver-70cm-_JLCPCB_compress.zip)
+- [JLCPCB Bom](70cm/JLCPCB/FMTransceiver-70cm_bom_jlc.csv)
+- [JLCPCB Pick&Place](70cm/JLCPCB/FMTransceiver-70cm_cpl_jlc.csv)
