@@ -47,13 +47,23 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 - **Spam-Schutz:** Das Formular schützen wir mit Cloudflare Turnstile (Cloudflare, Inc., USA). Dein Browser lädt dafür einen Baustein von Cloudflare, und unser Server lässt das Ergebnis von Cloudflare prüfen; dabei sieht Cloudflare deine IP-Adresse und technische Merkmale deines Browsers. Turnstile setzt keine Tracking-Cookies. Zusätzlich begrenzen wir, wie oft ein Antrag abgeschickt werden kann; dafür speichern wir deine IP-Adresse und E-Mail-Adresse nur als nicht umkehrbaren Hashwert. Die Zähler löschen wir, sobald die Begrenzung abgelaufen ist; der Hashwert deiner IP-Adresse bleibt beim Antrag, bis du aufgenommen wirst oder der Antrag gelöscht wird. Rechtsgrundlage ist unser berechtigtes Interesse am Schutz vor Spam und Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).
 - **Wie lange:** Wirst du aufgenommen, übernehmen wir deine Angaben in die Mitgliederverwaltung (siehe oben). Unbestätigte Anträge löschen wir 6 Monate nach Eingang, abgelehnte 6 Monate nach der Entscheidung.
 
+### Termine und Anmeldungen
+
+- **Was:** Der Vorstand veröffentlicht in der Vereinsverwaltung Termine. Du kannst dich zu einem Termin mit „komme“ oder „komme nicht“ melden; wir speichern deine Antwort mit Zeitpunkt.
+- **Wer sieht es:** Wer sich gemeldet hat, sieht nur der Vorstand. Andere Mitglieder sehen nur, wie viele zugesagt haben.
+- **E-Mails:** Wir schicken dir eine E-Mail, wenn ein Termin veröffentlicht wird, einige Tage vorher eine Erinnerung und eine Nachricht, wenn ein Termin abgesagt oder seine Zeit oder sein Ort geändert wird.
+- **Kalender-Abo:** Im Mitgliederbereich bekommst du einen persönlichen Link, mit dem du die Termine in deinem Kalender abonnieren kannst. Er enthält eine zufällige Zeichenfolge, aber keine Namen von Teilnehmern. Du kannst den Link jederzeit neu erzeugen; der alte gilt dann nicht mehr.
+- **Wozu und Rechtsgrundlage:** um Vereinstermine zu organisieren, im Rahmen der Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
+- **Wie lange:** Deine Antworten löschen wir ein Jahr nach dem Termin. Deinen Kalender-Link entfernen wir, wenn deine Daten nach dem Austritt anonymisiert werden; gültig ist er schon ab dem Austritt nicht mehr. Die Termine selbst bleiben erhalten.
+
 ### E-Mails
 
-Die Vereinsverwaltung schickt dir E-Mails, z. B. den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF) sowie Zahlungsbestätigungen. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO).
+Die Vereinsverwaltung schickt dir E-Mails, z. B. den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen sowie Nachrichten zu Vereinsterminen. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO).
 
 ## 3. Website oe5xrx.org
 
 - **Hosting:** Die Website liegt bei GitHub Pages (GitHub Inc., USA). GitHub speichert beim Aufruf technische Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und abzusichern. Darauf haben wir keinen Zugriff. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren Website (Art. 6 Abs. 1 lit. f DSGVO).
+- **Termine:** Wenn du die Startseite aufrufst, lädt dein Browser die Liste der nächsten öffentlichen Termine von unserem Server verein.oe5xrx.org. Dabei sehen unser Server und Cloudflare (siehe [Hosting und Backups](#hosting-und-backups)) deine IP-Adresse und technische Merkmale deines Browsers. Es werden dafür keine Cookies gesetzt und nichts über die üblichen kurzen Server-Logs hinaus gespeichert. Rechtsgrundlage ist unser berechtigtes Interesse an einer aktuellen Website (Art. 6 Abs. 1 lit. f DSGVO).
 - **Kein Tracking:** Wir verwenden keine Analyse-Tools und keine Werbung, und wir selbst setzen keine Cookies. Die Schriften liefern wir selbst aus. Ob du das helle oder dunkle Design gewählt hast, merkt sich nur dein Browser (lokaler Speicher); das wird nicht übertragen.
 - **Diagramme:** Die Bibliothek für Diagramme (Mermaid) lädt dein Browser vom Dienst jsDelivr. Dabei sieht jsDelivr deine IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse an einer funktionierenden Website (Art. 6 Abs. 1 lit. f DSGVO).
 
@@ -146,4 +156,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 4, gültig ab 13. Dezember 2026.
+Version 5, gültig ab XX. Dezember 2026.
