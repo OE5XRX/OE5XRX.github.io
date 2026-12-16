@@ -193,4 +193,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 6, gültig ab [Datum der Umstellung des Logins].
+Version 6, gültig ab TT. MMMM JJJJ (Umstellung des Logins).
