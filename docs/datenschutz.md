@@ -5,7 +5,7 @@ nav_order: 98
 
 # Datenschutzerklärung
 
-Diese Erklärung gilt für alles, was der Verein OE5XRX mit personenbezogenen Daten macht: die Mitgliederverwaltung und das Beitrittsformular auf verein.oe5xrx.org, diese Website, die Remote-Stationen auf remote.oe5xrx.org, die Vereins-Apps mit gemeinsamem Login und die Benachrichtigungen per E-Mail und Push. Wir halten sie bewusst kurz und konkret.
+Diese Erklärung gilt für alles, was der Verein OE5XRX mit personenbezogenen Daten macht: die Mitgliederverwaltung und das Beitrittsformular auf verein.oe5xrx.org, diese Website, die Remote-Stationen auf remote.oe5xrx.org, den gemeinsamen Login für alle Vereins-Apps und die Benachrichtigungen per E-Mail und Push. Wir halten sie bewusst kurz und konkret.
 
 ## 1. Verantwortlicher und Kontakt
 
@@ -20,7 +20,7 @@ Fragen, Auskunftswünsche oder Löschanträge schickst du formlos per E-Mail an 
 
 ## 2. Mitgliederverwaltung (verein.oe5xrx.org)
 
-Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltung auf [verein.oe5xrx.org](https://verein.oe5xrx.org). Sie läuft auf unserem Server, zusammen mit dem station-manager (siehe [Hosting und Backups](#hosting-und-backups)). Du meldest dich dort mit dem gemeinsamen Login an (siehe Abschnitt 5). Bisher haben wir dafür [Vereinsplaner](https://www.vereinsplaner.com) als Auftragsverarbeiter genutzt; bis zum Ende dieses Abos am 7. Jänner 2027 liegen die Daten noch zusätzlich dort und werden danach gelöscht.
+Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltung auf [verein.oe5xrx.org](https://verein.oe5xrx.org). Sie läuft auf unserem Server, zusammen mit dem station-manager (siehe [Hosting und Backups](#hosting-und-backups)). Bisher haben wir dafür [Vereinsplaner](https://www.vereinsplaner.com) als Auftragsverarbeiter genutzt; bis zum Ende dieses Abos am 7. Jänner 2027 liegen die Daten noch zusätzlich dort und werden danach gelöscht. In der Vereinsverwaltung liegt auch dein Konto, mit dem du dich bei allen Vereins-Apps anmeldest (siehe Abschnitt 5).
 
 ### Mitglieds- und Beitragsdaten
 
@@ -28,7 +28,7 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 - **Wozu:** um die Mitgliedschaft zu führen, Beiträge vorzuschreiben und einzuheben, zu mahnen und dich zu informieren.
 - **Rechtsgrundlage:** Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Für die Buchhaltung die gesetzliche Aufbewahrungspflicht (Art. 6 Abs. 1 lit. c DSGVO, § 132 BAO).
 - **Wer sieht es:** die Kassiere, der Obmann und sein Stellvertreter sowie die Rechnungsprüfer (ohne die internen Notizen), jeweils für ihre Aufgabe im Verein. Technisch haben auch die Admins Zugriff, die den Server betreuen.
-- **Mitgliederbereich:** Du selbst siehst in der Vereinsverwaltung deine Daten und Beiträge, lädst Mitglieds- und Zahlungsbestätigungen herunter, kannst Adresse, Telefon und E-Mail-Adresse ändern, deinen Austritt erklären und deine Daten exportieren. Eine vollständige Auskunft, etwa mit den internen Notizen des Vorstands, bekommst du auf Anfrage an [info@oe5xrx.org](mailto:info@oe5xrx.org).
+- **Mitgliederbereich:** Du selbst siehst in der Vereinsverwaltung deine Daten und Beiträge, lädst Mitglieds- und Zahlungsbestätigungen herunter, kannst Adresse, Telefon, E-Mail-Adresse und dein Funkprofil (siehe unten) ändern, deinen Austritt erklären und deine Daten exportieren. Eine vollständige Auskunft, etwa mit den internen Notizen des Vorstands, bekommst du auf Anfrage an [info@oe5xrx.org](mailto:info@oe5xrx.org).
 - **Sperre:** Ist ein Beitrag nach der Zahlungserinnerung noch offen, wirst du mit der 1. Mahnung in der Vereinsverwaltung gesperrt. Du siehst dort dann nur noch den offenen Betrag, den Zahlungs-QR-Code und den Kontakt zum Kassier; Austritt erklären und Datenexport bleiben möglich. Sobald der Beitrag bezahlt ist, wird die Sperre automatisch aufgehoben.
 - **Wie lange:** solange du Mitglied bist. Nach dem Austritt bewahren wir deine Mitglieds- und Beitragsdaten noch 7 Jahre auf, weil das Gesetz (BAO) es verlangt. Danach werden sie automatisch anonymisiert: Name, Kontaktdaten, Geburtsdatum und die PDFs werden entfernt, die Beträge bleiben ohne Bezug zu dir in der Buchhaltung.
 
@@ -47,6 +47,13 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 - **Spam-Schutz:** Das Formular schützen wir mit Cloudflare Turnstile (Cloudflare, Inc., USA). Dein Browser lädt dafür einen Baustein von Cloudflare, und unser Server lässt das Ergebnis von Cloudflare prüfen; dabei sieht Cloudflare deine IP-Adresse und technische Merkmale deines Browsers. Turnstile setzt keine Tracking-Cookies. Zusätzlich begrenzen wir, wie oft ein Antrag abgeschickt werden kann; dafür speichern wir deine IP-Adresse und E-Mail-Adresse nur als nicht umkehrbaren Hashwert. Die Zähler löschen wir, sobald die Begrenzung abgelaufen ist; der Hashwert deiner IP-Adresse bleibt beim Antrag, bis du aufgenommen wirst oder der Antrag gelöscht wird. Rechtsgrundlage ist unser berechtigtes Interesse am Schutz vor Spam und Missbrauch (Art. 6 Abs. 1 lit. f DSGVO).
 - **Wie lange:** Wirst du aufgenommen, übernehmen wir deine Angaben in die Mitgliederverwaltung (siehe oben). Unbestätigte Anträge löschen wir 6 Monate nach Eingang, abgelehnte 6 Monate nach der Entscheidung.
 
+### Funkprofil und Mitgliederverzeichnis
+
+- **Was:** was du freiwillig in deinem Funkprofil ergänzt: QTH, Locator, Koordinaten, Bild, Kurzbeschreibung und QRZ-Link. Dazu deine Sprache (Deutsch oder Englisch) für die Vereins-Apps. Hattest du diese Angaben früher im station-manager hinterlegt, haben wir sie beim Umzug des Logins in die Vereinsverwaltung übernommen.
+- **Mitgliederverzeichnis:** Mitglieder sehen in der Vereinsverwaltung ein Verzeichnis der anderen Mitglieder. Du erscheinst dort nur, wenn du das in deinem Funkprofil einschaltest; ab Werk ist es aus. Dann sehen andere Mitglieder dein Rufzeichen bzw. deine SWL-Kennung und deinen Namen und dazu nur die Felder, die du einzeln freigibst: QTH, Locator, Kurzbeschreibung, QRZ-Link, Bild, E-Mail-Adresse, Telefon und Ort. Koordinaten erscheinen nie im Verzeichnis. Ohne Freigabe sieht dein Funkprofil nur du; technisch haben auch die Admins Zugriff, die den Server betreuen.
+- **Wozu und Rechtsgrundlage:** damit sich Mitglieder untereinander finden, im Rahmen der Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Was du im Verzeichnis zeigst, entscheidest du selbst und kannst es jederzeit ändern.
+- **Wie lange:** Endet deine Mitgliedschaft, verschwindest du sofort aus dem Verzeichnis. Das Funkprofil samt Bild löschen wir, wenn deine Daten nach dem Austritt anonymisiert werden (siehe oben). Einzelne Angaben oder das Bild kannst du vorher jederzeit selbst löschen.
+
 ### Termine und Anmeldungen
 
 - **Was:** Der Vorstand veröffentlicht in der Vereinsverwaltung Termine. Du kannst dich zu einem Termin mit „komme“ oder „komme nicht“ melden; wir speichern deine Antwort mit Zeitpunkt.
@@ -58,7 +65,7 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 
 ### E-Mails
 
-Die Vereinsverwaltung schickt dir E-Mails, z. B. den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen sowie Nachrichten zu Vereinsterminen. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO).
+Die Vereinsverwaltung schickt dir E-Mails, z. B. deine Login-Codes und Hinweise zu neuen Anmeldungen (siehe Abschnitt 5), den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen sowie Nachrichten zu Vereinsterminen. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO).
 
 ## 3. Website oe5xrx.org
 
@@ -69,15 +76,14 @@ Die Vereinsverwaltung schickt dir E-Mails, z. B. den Bestätigungslink zum Beitr
 
 ## 4. Remote-Stationen (remote.oe5xrx.org)
 
-Für die Remote-Stationen betreiben wir eine eigene Plattform, den station-manager. Ein Konto dort legt ein Admin für Mitglieder und Beitrittswerber an. Beim nächsten Login nach jeder neuen Version dieser Erklärung bestätigst du, dass du sie zur Kenntnis genommen hast; wir speichern dazu Version und Zeitpunkt.
+Für die Remote-Stationen betreiben wir eine eigene Plattform, den station-manager. Du meldest dich dort mit deinem Konto aus der Vereinsverwaltung an (siehe Abschnitt 5). Dein Konto im station-manager legt die Vereinsverwaltung an, sobald du Mitglied bist, damit dir schon vor deinem ersten Login Stationen zugewiesen werden können. Beim nächsten Login nach jeder neuen Version dieser Erklärung bestätigst du, dass du sie zur Kenntnis genommen hast; wir speichern dazu Version und Zeitpunkt.
 
-### Profildaten
+### Kontodaten
 
-- **Was:** Rufzeichen bzw. Benutzername, Name, E-Mail-Adresse und was du freiwillig ergänzt, z. B. Adresse, Telefon, QTH, Locator, Bild, Kurzbeschreibung oder QRZ-Link.
-- **Wozu:** um dir Zugang zu geben und die Stationen zu verwalten. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Ohne Benutzernamen (meist dein Rufzeichen) und E-Mail-Adresse können wir dir kein Konto anlegen.
-- **Mitgliederverzeichnis:** Andere Mitglieder sehen von dir Rufzeichen, Name, E-Mail-Adresse, Mitgliedsstufe, Bild, Kurzbeschreibung, QTH, Locator, QRZ-Link, Beitrittsjahr und deine Stations- und Regionszuweisungen. Adresse, Telefon und Koordinaten sehen nur du und die Admins. In deinem Profil kannst du die Sichtbarkeit im Verzeichnis abschalten; dann sehen andere Mitglieder nur Rufzeichen, Mitgliedsstufe und Bild.
-- **Adresse:** Gibst du eine Adresse an, schickt unser Server sie an den Dienst Nominatim von OpenStreetMap, um daraus Koordinaten und deinen Locator zu berechnen. Übermittelt wird nur die Adresse.
-- **Wie lange:** solange du Mitglied bist, siehe [Austritt](#6-austritt). Als Beitrittswerber bis zur Entscheidung über deinen Beitritt (Art. 6 Abs. 1 lit. b DSGVO, vorvertragliche Maßnahmen); wirst du nicht Mitglied, löschen wir dein Konto.
+- **Was:** Rufzeichen bzw. SWL-Kennung, Name, E-Mail-Adresse, Sprache und ob deine Mitgliedschaft aktiv oder gesperrt ist. Diese Angaben bekommt der station-manager von der Vereinsverwaltung (siehe Abschnitt 5); ändern kannst du sie nur dort. Der station-manager selbst pflegt, welche Stationen und Regionen dir zugewiesen sind und ob du Stationen verwaltest (Staff) oder Admin bist, dazu deine Einstellungen für Benachrichtigungen.
+- **Wozu:** um dir Zugang zu geben und die Stationen zu verwalten. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
+- **Funkprofil:** Dein Funkprofil (QTH, Locator, Bild, Kurzbeschreibung, QRZ-Link) und das Mitgliederverzeichnis liegen jetzt in der Vereinsverwaltung (siehe Abschnitt 2).
+- **Wie lange:** solange du Mitglied bist, siehe [Austritt](#6-austritt).
 
 ### Betriebsprotokoll
 
@@ -92,11 +98,11 @@ Für die Remote-Stationen betreiben wir eine eigene Plattform, den station-manag
 - **Audio:** Was du hörst oder sendest, wird grundsätzlich nicht aufgezeichnet. Von SSTV speichern wir nur die dekodierten Bilder, für eine Sendung kurz die daraus erzeugte Audiodatei und, nur auf Anforderung eines Admins, einen Diagnose-Mitschnitt des Empfangs (siehe unten).
 - **Terminal-Inhalte:** Von einer Terminal-Sitzung speichern wir nur, wer sie wann geöffnet hat, nicht was darin eingegeben oder angezeigt wurde.
 
-### Logins und Sitzungen
+### Anmeldungen und Kontoänderungen
 
-- **Was:** Änderungen an deinem Konto (z. B. Passwort, E-Mail-Adresse, Rechte), Anmeldungen über den gemeinsamen Login (siehe Abschnitt 5) und deine aktiven Sitzungen, jeweils mit IP-Adresse. Bei Sitzungen speichern wir zusätzlich die Browser-Kennung (User-Agent) und ermitteln aus der IP-Adresse Land und Stadt. Das macht eine Datenbank auf unserem eigenen Server; die IP-Adresse geht dafür an niemanden weiter. Für die Anmeldung setzt der station-manager ein technisch notwendiges Sitzungs-Cookie.
-- **Wozu:** damit du deine aktiven Sitzungen siehst und wir Missbrauch erkennen. Rechtsgrundlage ist unser berechtigtes Interesse an der Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).
-- **Wie lange:** IP-Adresse, Browser-Kennung, Land und Stadt werden nach 90 Tagen gelöscht. Der Eintrag selbst, also wer sich wann angemeldet hat, bleibt 12 Monate. Auch die IP-Adresse einer Station wird nach 90 Tagen aus dem Protokoll entfernt. Abgelaufene Sitzungen und Zugangs-Tokens räumen wir regelmäßig weg.
+- **Was:** wann du dich über den gemeinsamen Login (siehe Abschnitt 5) angemeldet hast und ob dabei ein zweiter Faktor bestätigt war, Änderungen an deinem Konto (z. B. Rechte, Sperre, Abgleich mit der Vereinsverwaltung) und das Beenden deiner Sitzungen. Manche Einträge, etwa wenn ein Admin dein Konto ändert, enthalten die IP-Adresse dessen, der die Änderung vorgenommen hat. Für die Anmeldung setzt der station-manager ein technisch notwendiges Sitzungs-Cookie.
+- **Wozu:** um Missbrauch zu erkennen und nachvollziehen zu können, wer was am Konto geändert hat. Rechtsgrundlage ist unser berechtigtes Interesse an der Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).
+- **Wie lange:** IP-Adressen werden nach 90 Tagen gelöscht. Der Eintrag selbst bleibt 12 Monate. Auch die IP-Adresse einer Station wird nach 90 Tagen aus dem Protokoll entfernt. Abgelaufene Sitzungen und Zugangs-Tokens räumen wir regelmäßig weg.
 
 ### APRS-Empfang
 
@@ -107,13 +113,13 @@ Unsere Stationen empfangen APRS-Aussendungen auf Funk, auch von Funkamateuren, d
 - **Was:** Bilder, die eine Station per SSTV empfangen oder gesendet hat, jeweils mit Station, Frequenz, Mode und Zeitpunkt. Bei empfangenen Bildern speichern wir, wer den Empfang gestartet hat, bei gesendeten das Rufzeichen dessen, der gesendet hat. Ein Bild kann selbst Rufzeichen enthalten, die der Absender eingeblendet hat, auch von Funkamateuren, die nicht Mitglied sind.
 - **Wozu:** um die Bilder im station-manager in einer Galerie zu zeigen. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO) und unser berechtigtes Interesse am Amateurfunkbetrieb (Art. 6 Abs. 1 lit. f DSGVO); empfangene Bilder wurden vom Absender selbst öffentlich ausgesendet.
 - **Gesendet ist öffentlich:** Was du per SSTV sendest, kann jeder mit einem passenden Empfänger mitempfangen. Sende nur Bilder, die öffentlich sein dürfen.
-- **Wer sieht es:** Mitglieder und Beitrittswerber, die die Station im station-manager sehen. Deine eigenen gesendeten Bilder kannst du selbst löschen; Mitglieder, die Stationen verwalten (Staff), und die Admins können alle Bilder einer Station löschen.
+- **Wer sieht es:** Mitglieder, die die Station im station-manager sehen. Deine eigenen gesendeten Bilder kannst du selbst löschen; Mitglieder, die Stationen verwalten (Staff), und die Admins können alle Bilder einer Station löschen.
 - **Wie lange:** 90 Tage, dann werden Bild und Angaben automatisch gelöscht. Die Frist können die Admins anpassen. Ein Foto, das du für eine Sendung hochlädst, aber nicht sendest, halten wir höchstens 1 Stunde für die Vorschau vor und löschen es dann. Für eine SSTV-Sendung erzeugen wir aus dem Bild kurz eine Audiodatei, die die Station herunterlädt; sie wird nach der Sendung oder einem Abbruch gelöscht, spätestens nach 2 Stunden.
 - **Diagnose-Mitschnitt:** Treten beim SSTV-Empfang Probleme auf, kann ein Admin während eines laufenden Empfangs einen Diagnose-Mitschnitt anfordern. Dann speichern wir die letzten höchstens 3 Minuten des Empfangsaudios der Station als Audiodatei, also nur, was der Empfänger gehört hat, nie dein Mikrofon, zusammen mit Zeitpunkt, dem anfordernden Admin und einer optionalen Notiz. Die Station hält dafür während eines Empfangs laufend nur die letzten 3 Minuten im Arbeitsspeicher; ohne Anforderung wird nichts gespeichert. Der Mitschnitt dient nur der Fehlersuche, nur die Admins können ihn abrufen, und er wird nach 14 Tagen automatisch gelöscht. Rechtsgrundlage ist unser berechtigtes Interesse an einem störungsfreien Betrieb der Vereinsstationen (Art. 6 Abs. 1 lit. f DSGVO).
 
 ### Benachrichtigungen
 
-- **E-Mail:** Der station-manager und InvenTree schicken dir E-Mails mit Einladungs-, Passwort- und Bestätigungslinks und, wenn du für eine Station zuständig bist, Alarm-Meldungen zu dieser Station. Der Versand läuft wie bei der Vereinsverwaltung über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
+- **E-Mail:** Der station-manager schickt dir, wenn du für eine Station zuständig bist, Alarm-Meldungen zu dieser Station. Deine Login-Codes kommen von der Vereinsverwaltung (siehe Abschnitt 5). Der Versand läuft beim station-manager und bei InvenTree wie bei der Vereinsverwaltung über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
 - **Push:** Push-Benachrichtigungen sind freiwillig; du schaltest sie selbst ein und jederzeit wieder ab (Art. 6 Abs. 1 lit. a DSGVO). Die Nachricht läuft über den Push-Dienst des Herstellers deines Browsers, z. B. Google, Mozilla oder Apple.
 
 ### Hosting und Backups
@@ -121,20 +127,51 @@ Unsere Stationen empfangen APRS-Aussendungen auf Funk, auch von Funkamateuren, d
 - **Server:** station-manager, Vereinsverwaltung und InvenTree laufen bei Hetzner Online GmbH, Rechenzentrum Nürnberg, Deutschland. Hetzner ist unser Auftragsverarbeiter.
 - **Verbindung:** Aufrufe von remote.oe5xrx.org, sso.oe5xrx.org (gemeinsamer Login), verein.oe5xrx.org und parts.oe5xrx.org (InvenTree) laufen über Cloudflare, das die verschlüsselte Verbindung entgegennimmt und an unseren Server weiterreicht. Dabei sieht Cloudflare deine IP-Adresse und die übertragenen Daten; Cloudflare ist dafür unser Auftragsverarbeiter.
 - **Backups:** Wir sichern die Daten verschlüsselt (restic). Der Schlüssel bleibt bei uns. Gespeichert werden die Backups bei Cloudflare R2 mit Speicherort in der EU; Cloudflare ist dafür unser Auftragsverarbeiter. Wir heben sie ca. 12 Monate auf und verwenden sie nur, um nach einem Ausfall Daten wiederherzustellen. Gelöschte Daten können deshalb noch bis zu ca. 12 Monate in einem Backup stehen.
-- **Externe Bausteine:** Einige Programmbibliotheken der Oberfläche (htmx, Alpine.js, xterm.js) lädt dein Browser vom Dienst jsDelivr, die Kartenkacheln der APRS-Karte von OpenStreetMap. Dabei sehen diese Dienste deine IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse an einer funktionierenden Oberfläche (Art. 6 Abs. 1 lit. f DSGVO).
+- **Externe Bausteine:** Einige Programmbibliotheken der Oberfläche des station-managers (htmx, Alpine.js, xterm.js) lädt dein Browser vom Dienst jsDelivr, die Kartenkacheln der APRS-Karte von OpenStreetMap. Dabei sehen diese Dienste deine IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse an einer funktionierenden Oberfläche (Art. 6 Abs. 1 lit. f DSGVO).
 
-## 5. Gemeinsamer Login für Vereins-Apps
+## 5. Konto und gemeinsamer Login (sso.oe5xrx.org)
 
-Mit deinem Konto auf remote.oe5xrx.org meldest du dich auch bei anderen Vereins-Apps an, etwa bei der Vereinsverwaltung (siehe Abschnitt 2), der Bauteil-Verwaltung (InvenTree) oder dem internen Vereins-Web. Meldest du dich dort an, gibt der station-manager an diese App weiter: dein Rufzeichen, deinen Namen, deine E-Mail-Adresse, deine Sprache und deine Gruppen (Mitgliedsstufe, Stations- und Regionszuweisungen sowie weitere Vereinsgruppen). Die App braucht das, um dich zu erkennen und dir die passenden Rechte zu geben. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Die App legt dafür ein eigenes Konto für dich an; beim Austritt wird auch dieses Konto gelöscht. Ausnahme ist die Vereinsverwaltung: Dein Konto dort und deine Mitglieds- und Beitragsdaten bleiben nach dem Austritt noch 7 Jahre (siehe Abschnitt 2). In der Vereinsverwaltung siehst du nur etwas, wenn der Vorstand deinen Login mit deinem Mitgliedseintrag verknüpft hat. Auch diese Logins landen im Protokoll (12 Monate, IP 90 Tage).
+Dein Konto für alle Vereins-Apps liegt in der Vereinsverwaltung. Mit ihm meldest du dich dort an und über den Login-Dienst sso.oe5xrx.org auch beim station-manager, bei der Bauteil-Verwaltung (InvenTree) und bei Grafana. Früher lagen Konten und Login im station-manager; dorthin gelangen Daten jetzt nur noch so, wie unten beschrieben.
+
+### Konto
+
+- **Was:** Jedes Mitglied hat genau ein Konto. Die Vereinsverwaltung legt es an, wenn du aufgenommen wirst; Benutzername ist dein Rufzeichen bzw. deine SWL-Kennung. Dazu gehören eine interne Kennnummer, die sich nie ändert, dein Name, deine E-Mail-Adresse und wann du sie zuletzt bestätigt hast, deine Sprache und deine Gruppen (Mitglied, Vorstand, Rechnungsprüfer und weitere Vereinsgruppen, die der Vorstand für den Zugang zu einzelnen Apps vergibt).
+- **Wozu und Rechtsgrundlage:** damit du die Vereins-Apps nutzen kannst, im Rahmen der Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
+- **Wie lange:** Endet deine Mitgliedschaft, wird dein Konto deaktiviert; du kannst dich dann in keiner Vereins-App mehr anmelden. Name und E-Mail-Adresse entfernen wir aus dem Konto, wenn deine Daten nach dem Austritt anonymisiert werden (siehe Abschnitt 2).
+
+### Anmeldung
+
+- **Ohne Passwort:** Du meldest dich mit einem Einmal-Code an, den wir dir per E-Mail schicken, oder mit einem Passkey. Der Code hat 6 Stellen, gilt 10 Minuten und nur einmal. Wir speichern ihn nur als nicht umkehrbaren Hashwert und löschen ihn einen Tag, nachdem er benutzt wurde oder abgelaufen ist.
+- **Passkey (freiwillig):** Legst du in deinem Konto einen Passkey an, speichern wir seinen öffentlichen Schlüssel, seine technische Kennung, den Namen, den du ihm gibst (z. B. den Gerätenamen), und wann er angelegt und zuletzt benutzt wurde. Der geheime Schlüssel bleibt auf deinem Gerät. Du kannst Passkeys jederzeit selbst entfernen.
+- **Zweiter Faktor:** Für den Vorstandsbereich, den Bereich der Rechnungsprüfer und die Admin-Funktionen im station-manager brauchst du zusätzlich einen zweiten Faktor: einen Passkey oder eine Authenticator-App. Für die Authenticator-App speichern wir ihren Namen und ihr Geheimnis, das wir verschlüsselt ablegen. Einrichten oder zurücksetzen kannst du einen zweiten Faktor nur, wenn ein anderes Vorstandsmitglied das freigibt; die übrigen Vorstandsmitglieder bekommen darüber eine Info-Mail. Die Freigaben löschen wir ein Jahr nach ihrem Abschluss; im Protokoll (siehe unten) bleiben sie erhalten.
+- **Sitzung:** Nach der Anmeldung bleibst du bis zu 7 Tage nach deiner letzten Aktivität angemeldet. Dafür setzt die Vereinsverwaltung ein technisch notwendiges Sitzungs-Cookie.
+- **Missbrauchsschutz:** Wir begrenzen, wie oft ein Code angefordert oder eingegeben werden kann. Dafür zählen wir je IP-Adresse und je Konto mit; IP-Adresse und Kennung speichern wir dabei nur als nicht umkehrbaren Schlüsselwert. Die Zähler löschen wir, sobald die Begrenzung abgelaufen ist.
+
+### Neue Geräte und Sicherheitssperre
+
+- **Was:** Damit wir erkennen, ob du dich von einem neuen Gerät oder Browser anmeldest, legen wir in deinem Browser ein Cookie mit einer zufälligen Zeichenfolge ab. Bei uns speichern wir davon nur einen Hashwert, dazu die Browser-Kennung (User-Agent) und wann das Gerät zuerst und zuletzt benutzt wurde. IP-Adresse und Ort speichern wir dafür nicht.
+- **Hinweis-Mail:** Meldest du dich von einem neuen Gerät an, schicken wir dir eine E-Mail mit Zeitpunkt und Browser. Warst du das nicht, kannst du über einen Link darin, der 7 Tage gilt, alle Sitzungen beenden und dein Konto sperren lassen. Diese Sicherheitssperre hebt nur ein Vorstandsmitglied wieder auf, nachdem es die Sache geprüft hat.
+- **Wozu und Rechtsgrundlage:** um fremde Anmeldungen zu erkennen und dein Konto zu schützen; unser berechtigtes Interesse an der Sicherheit (Art. 6 Abs. 1 lit. f DSGVO).
+- **Wie lange:** Das Cookie gilt höchstens 400 Tage. Den Eintrag zu einem Gerät löschen wir 400 Tage nach seiner letzten Benutzung, den Link aus der Hinweis-Mail 30 Tage nach Ablauf oder Benutzung.
+
+### Protokoll
+
+Anmeldungen (mit Code oder Passkey, mit oder ohne zweiten Faktor), neue Geräte, das Einrichten und Entfernen von Faktoren, Freigaben, Sperren und den Abgleich mit dem station-manager halten wir im Protokoll der Vereinsverwaltung fest, so wie dort jede Änderung (siehe Abschnitt 2). Es dient der Sicherheit und der Aufklärung von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO). Wenn deine Daten nach dem Austritt anonymisiert werden, entfernen wir daraus auch die Angaben zu deinem Konto.
+
+### Weitergabe an die Vereins-Apps
+
+- **Beim Login:** Meldest du dich bei einer Vereins-App an, gibt die Vereinsverwaltung ihr deine interne Kennnummer, dein Rufzeichen bzw. deine SWL-Kennung, deinen Namen, deine E-Mail-Adresse und ob sie bestätigt ist, deine Sprache, deine Gruppen sowie ob und wann du einen zweiten Faktor bestätigt hast. Die App braucht das, um dich zu erkennen und dir die passenden Rechte zu geben. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO). Die App legt dafür ein eigenes Konto für dich an; beim Austritt wird auch dieses Konto gelöscht.
+- **Abgleich mit dem station-manager:** Dem station-manager schickt die Vereinsverwaltung dieselben Angaben und dazu, ob dein Konto aktiv, gesperrt oder deaktiviert ist, zusätzlich direkt von Server zu Server, sobald sich etwas daran ändert. So kennt er dich schon vor deinem ersten Login und kann dir Stationen zuweisen.
+- **Sperre:** Bist du gesperrt (wegen eines offenen Beitrags oder per Sicherheitssperre) oder ist dein Konto deaktiviert, meldet dich die Vereinsverwaltung bei keiner anderen App mehr an. Der station-manager beendet deine Sitzungen sofort, Grafana spätestens nach einer Stunde, InvenTree spätestens nach einem Tag. Meldest du dich in der Vereinsverwaltung ab, endet auch deine Sitzung im station-manager.
 
 ## 6. Austritt
 
 Trittst du aus dem Verein aus, gilt ab dem Tag, an dem dein Austritt wirksam wird (den Tag zeigt dir die Vereinsverwaltung, wenn du den Austritt dort erklärst):
 
-1. **Sofort:** Dein Konto wird gesperrt, alle Sitzungen werden beendet. Wir löschen dein Profil: E-Mail, Name, Adresse, Telefon, Koordinaten, Locator, Bild, Kurzbeschreibung, QRZ-Link, Push-Abos und Stations-Zuweisungen. **Nur dein Rufzeichen bleibt**, damit das Betriebsprotokoll für eine eventuelle Anfrage der Fernmeldebehörde noch zuordenbar ist.
+1. **Sofort:** Dein Konto wird deaktiviert; du kannst dich in keiner Vereins-App mehr anmelden, und deine Sitzungen im station-manager werden beendet. Im station-manager löschen wir E-Mail, Name, Push-Abos und Stations-Zuweisungen. **Nur dein Rufzeichen bleibt**, damit das Betriebsprotokoll für eine eventuelle Anfrage der Fernmeldebehörde noch zuordenbar ist.
 2. **Nach 12 Monaten:** Auch der Rest wird endgültig gelöscht. Inhalte, die du für den Verein erstellt hast, z. B. Einträge im Stations-Logbuch oder Fotos, bleiben erhalten; der Verweis auf dich wird entfernt.
 
-Das gilt für den station-manager. In der Vereinsverwaltung bleiben deine Mitglieds- und Beitragsdaten nach dem Austritt noch 7 Jahre und werden dann anonymisiert (siehe Abschnitt 2).
+Das gilt für den station-manager. In der Vereinsverwaltung bleiben deine Mitglieds- und Beitragsdaten nach dem Austritt noch 7 Jahre und werden dann anonymisiert (siehe Abschnitt 2); dabei löschen wir auch dein Funkprofil und entfernen Name und E-Mail-Adresse aus deinem Konto. Im Mitgliederverzeichnis erscheinst du schon ab dem Austritt nicht mehr.
 
 Läuft gerade eine Anfrage einer Behörde zu einem konkreten Fall, wird das Löschen der betroffenen Daten angehalten, bis der Fall erledigt ist.
 
@@ -142,11 +179,11 @@ Willst du nur eine Pause machen, können wir dein Konto auch nur **deaktivieren*
 
 ## 7. Anbieter außerhalb der EU
 
-GitHub, Cloudflare (Verbindung zu unseren Apps, Backups, E-Mail-Weiterleitung und Spam-Schutz im Beitrittsformular) und die Push-Dienste von Google, Mozilla und Apple sind Unternehmen mit Sitz in den USA; auch jsDelivr arbeitet mit Rechenzentren weltweit. Dabei können Daten, vor allem deine IP-Adresse, in die USA gelangen. Wir stützen das auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework (Art. 45 DSGVO), soweit der Anbieter dort zertifiziert ist, sonst auf die Standardvertragsklauseln des Anbieters (Art. 46 DSGVO). OpenStreetMap (Nominatim und Kartenkacheln) wird von der OpenStreetMap Foundation im Vereinigten Königreich betrieben; dafür gibt es einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
+GitHub, Cloudflare (Verbindung zu unseren Apps, Backups, E-Mail-Weiterleitung und Spam-Schutz im Beitrittsformular) und die Push-Dienste von Google, Mozilla und Apple sind Unternehmen mit Sitz in den USA; auch jsDelivr arbeitet mit Rechenzentren weltweit. Dabei können Daten, vor allem deine IP-Adresse, in die USA gelangen. Wir stützen das auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework (Art. 45 DSGVO), soweit der Anbieter dort zertifiziert ist, sonst auf die Standardvertragsklauseln des Anbieters (Art. 46 DSGVO). OpenStreetMap (Kartenkacheln der APRS-Karte) wird von der OpenStreetMap Foundation im Vereinigten Königreich betrieben; dafür gibt es einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
 
 ## 8. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist und dein Login mit deinem Mitgliedsdatensatz verknüpft ist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich exportieren; der Export bleibt auch bei einer Sperre wegen Zahlungsrückstand möglich.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich exportieren; der Export bleibt auch bei einer Sperre wegen Zahlungsrückstand möglich.
 
 Nicht sofort löschen können wir, was wir gesetzlich aufbewahren müssen (Buchhaltung, 7 Jahre) oder für den Nachweis gegenüber der Fernmeldebehörde weiter brauchen (Betriebsprotokoll, 12 Monate).
 
@@ -156,4 +193,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 5, gültig ab 13. Dezember 2026.
+Version 6, gültig ab TT. MMMM JJJJ (Umstellung des Logins).
