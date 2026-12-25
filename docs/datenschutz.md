@@ -77,7 +77,7 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 
 ### E-Mails
 
-Die Vereinsverwaltung schickt dir E-Mails, z. B. deine Login-Codes und Hinweise zu neuen Anmeldungen (siehe Abschnitt 5), den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen, Nachrichten zu Vereinsterminen sowie den Newsletter. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO), beim Newsletter wie oben beschrieben.
+Die Vereinsverwaltung schickt dir E-Mails, z. B. deine Login-Codes und Hinweise zu neuen Anmeldungen (siehe Abschnitt 5), den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen, Nachrichten zu Vereinsterminen sowie den Newsletter. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO), beim Newsletter wie oben beschrieben und bei den Hinweisen zu neuen Anmeldungen unser berechtigtes Interesse an der Sicherheit deines Kontos (Art. 6 Abs. 1 lit. f DSGVO, siehe Abschnitt 5).
 
 ## 3. Website oe5xrx.org
 
@@ -133,7 +133,7 @@ Unsere Stationen empfangen APRS-Aussendungen auf Funk, auch von Funkamateuren, d
 
 ### Benachrichtigungen
 
-- **E-Mail:** Der station-manager schickt dir, wenn du für eine Station zuständig bist, Alarm-Meldungen zu dieser Station. Deine Login-Codes kommen von der Vereinsverwaltung (siehe Abschnitt 5). Der Versand läuft beim station-manager und bei InvenTree wie bei der Vereinsverwaltung über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
+- **E-Mail:** Der station-manager schickt dir, wenn du für eine Station zuständig bist, Alarm-Meldungen zu dieser Station. Deine Login-Codes kommen von der Vereinsverwaltung (siehe Abschnitt 5). Der Versand läuft beim station-manager wie bei der Vereinsverwaltung über Brevo (Sendinblue SAS, Frankreich), ebenso, wenn InvenTree dir E-Mails schickt; Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
 - **Push:** Push-Benachrichtigungen sind freiwillig; du schaltest sie selbst ein und jederzeit wieder ab (Art. 6 Abs. 1 lit. a DSGVO). Die Nachricht läuft über den Push-Dienst des Herstellers deines Browsers, z. B. Google, Mozilla oder Apple.
 
 ### Hosting und Backups
