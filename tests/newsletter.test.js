@@ -28,6 +28,8 @@ test("safeUrl lässt nur Links ins Newsletter-Archiv zu", () => {
   assert.equal(safeUrl("javascript:alert(1)"), null);
   assert.equal(safeUrl("http://verein.oe5xrx.org/newsletter/x/"), null);
   assert.equal(safeUrl(undefined), null);
+  assert.equal(safeUrl("https://verein.oe5xrx.org/newsletter/../admin/"), null);
+  assert.equal(safeUrl("https://verein.oe5xrx.org/newsletter/%2e%2e/admin/"), null);
 });
 
 test("normalize prüft die Antwort und übernimmt die Felder", () => {
@@ -125,12 +127,12 @@ for (const [name, fetchImpl] of [
   ["ungültigem JSON", () => Promise.resolve({ ok: true, json: () => Promise.reject(new SyntaxError("x")) })],
   ["Netzwerkfehler", () => Promise.reject(new TypeError("net"))]
 ]) {
-  test("load zeigt den Archiv-Hinweis mit Link bei " + name, async () => {
+  test("load zeigt einen Hinweis bei " + name, async () => {
     global.document = fakeDocument();
     const c = document.createElement("div");
     await load(c, fetchImpl);
-    assert.equal(text(c), "Alle Ausgaben findest du auf verein.oe5xrx.org/newsletter.");
-    assert.equal(find(c, (n) => n.tagName === "a").href, "https://verein.oe5xrx.org/newsletter/");
+    assert.equal(text(c), "Die letzten Ausgaben konnten gerade nicht geladen werden.");
+    assert.equal(find(c, (n) => n.tagName === "ul"), null);
     assert.equal(c.attrs["aria-busy"], undefined);
   });
 }

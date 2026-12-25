@@ -7,7 +7,6 @@
   "use strict";
 
   var ENDPOINT = "https://verein.oe5xrx.org/newsletter/letzte.json";
-  var ARCHIVE_URL = "https://verein.oe5xrx.org/newsletter/";
   var LINK_PREFIX = "https://verein.oe5xrx.org/newsletter/";
   var TIMEOUT_MS = 5000;
   var MAX_ISSUES = 5;
@@ -29,8 +28,18 @@
     return m[3] + "." + m[2] + "." + m[1];
   }
 
+  // Nur Links ins Archiv; geparst, damit "/newsletter/../" nicht aus dem Pfad herausführt.
   function safeUrl(url) {
-    return typeof url === "string" && url.indexOf(LINK_PREFIX) === 0 ? url : null;
+    if (typeof url !== "string" || url.indexOf(LINK_PREFIX) !== 0) {
+      return null;
+    }
+    var parsed;
+    try {
+      parsed = new URL(url);
+    } catch (e) {
+      return null;
+    }
+    return parsed.href.indexOf(LINK_PREFIX) === 0 ? parsed.href : null;
   }
 
   function el(tag, className, text) {
@@ -95,13 +104,8 @@
   }
 
   function renderFallback(container) {
-    var p = el("p", "newsletter__note");
-    p.appendChild(document.createTextNode("Alle Ausgaben findest du auf "));
-    var a = el("a", null, "verein.oe5xrx.org/newsletter");
-    a.href = ARCHIVE_URL;
-    p.appendChild(a);
-    p.appendChild(document.createTextNode("."));
-    container.replaceChildren(p);
+    // Archiv und Anmeldung verlinkt schon die feste Zeile unter dem Baustein.
+    container.replaceChildren(el("p", "newsletter__note", "Die letzten Ausgaben konnten gerade nicht geladen werden."));
   }
 
   function load(container, fetchImpl) {
