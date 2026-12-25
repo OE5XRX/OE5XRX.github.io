@@ -5,7 +5,7 @@ nav_order: 98
 
 # Datenschutzerklärung
 
-Diese Erklärung gilt für alles, was der Verein OE5XRX mit personenbezogenen Daten macht: die Mitgliederverwaltung und das Beitrittsformular auf verein.oe5xrx.org, diese Website, die Remote-Stationen auf remote.oe5xrx.org, die Vereins-Apps mit gemeinsamem Login und die Benachrichtigungen per E-Mail und Push. Wir halten sie bewusst kurz und konkret.
+Diese Erklärung gilt für alles, was der Verein OE5XRX mit personenbezogenen Daten macht: die Mitgliederverwaltung, das Beitrittsformular und den Newsletter auf verein.oe5xrx.org, diese Website, die Remote-Stationen auf remote.oe5xrx.org, die Vereins-Apps mit gemeinsamem Login und die Benachrichtigungen per E-Mail und Push. Wir halten sie bewusst kurz und konkret.
 
 ## 1. Verantwortlicher und Kontakt
 
@@ -56,14 +56,27 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 - **Wozu und Rechtsgrundlage:** um Vereinstermine zu organisieren, im Rahmen der Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO).
 - **Wie lange:** Deine Antworten löschen wir ein Jahr nach dem Termin. Deinen Kalender-Link entfernen wir, wenn deine Daten nach dem Austritt anonymisiert werden; gültig ist er schon ab dem Austritt nicht mehr. Die Termine selbst bleiben erhalten.
 
+### Newsletter
+
+Über die Vereinsverwaltung verschicken wir einen Newsletter mit Neuigkeiten aus dem Verein. Die Ausgaben stehen auch öffentlich im Archiv unter [verein.oe5xrx.org/newsletter](https://verein.oe5xrx.org/newsletter/) und als RSS- bzw. Atom-Feed; das Archiv enthält keine Daten über Empfänger. Daneben gibt es interne Vereinsmitteilungen, die nur an Mitglieder gehen und nicht öffentlich sind.
+
+- **Anmeldung ohne Mitgliedschaft:** Unter [verein.oe5xrx.org/newsletter/anmelden](https://verein.oe5xrx.org/newsletter/anmelden/) gibst du deine E-Mail-Adresse und, wenn du willst, deinen Vornamen für die Anrede an. Danach bekommst du eine E-Mail mit einem Bestätigungslink, der 7 Tage gilt (Double-Opt-in). Erst wenn du ihn bestätigst, bekommst du den Newsletter. Unbestätigte Anmeldungen löschen wir nach Ablauf des Links. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).
+- **Nachweis der Einwilligung:** Bei der Bestätigung speichern wir den Zeitpunkt und deine IP-Adresse als nicht umkehrbaren Hashwert. Meldest du dich ab, löschen wir deinen Eintrag mit E-Mail-Adresse und Name. Als Nachweis, dass du eingewilligt hattest, bleiben nur Bestätigungszeitpunkt, IP-Hashwert, Ende des Abos und ein nicht umkehrbarer Hashwert deiner E-Mail-Adresse, und zwar 3 Jahre nach dem Ende des Abos. Rechtsgrundlage dafür ist unsere Pflicht, die Einwilligung nachweisen zu können (Art. 7 Abs. 1 DSGVO, Art. 6 Abs. 1 lit. c DSGVO). Mit demselben Hashwert sperren wir die Adresse 30 Tage lang gegen eine neue Anmeldung, damit niemand anderer dich gleich nach der Abmeldung wieder einträgt.
+- **Spam-Schutz:** Das Anmeldeformular schützen wir wie das Beitrittsformular mit Cloudflare Turnstile und einer Begrenzung, wie oft eine Anmeldung abgeschickt werden kann (siehe [Beitrittsformular](#beitrittsformular)).
+- **Mitglieder:** Als Mitglied bekommst du den Newsletter, ohne dich anzumelden, solange du ihn nicht abbestellst. Rechtsgrundlage ist unser berechtigtes Interesse, unsere Mitglieder über das Vereinsleben zu informieren (Art. 6 Abs. 1 lit. f DSGVO). Du kannst jederzeit widersprechen: über den Abmelde-Link in jeder Ausgabe oder im Mitgliederbereich der Vereinsverwaltung. Vereinsmitteilungen gehören zur Mitgliedschaft (Art. 6 Abs. 1 lit. b DSGVO) und bekommst du unabhängig davon.
+- **Abmelden:** Jede Ausgabe enthält einen Abmelde-Link; viele E-Mail-Programme zeigen dafür auch einen eigenen Knopf an. Die Abmeldung wirkt sofort.
+- **Versand:** Der Versand läuft über Brevo (siehe [E-Mails](#e-mails)). Brevo bekommt nur die einzelnen E-Mails zum Zustellen; die Liste der Empfänger führen wir selbst in der Vereinsverwaltung. Wir werten nicht aus, wer eine Ausgabe öffnet oder welche Links darin angeklickt werden. Damit wir Fehler beim Versand finden, speichern wir je Ausgabe, an wen sie ging und ob die Zustellung geklappt hat; das löschen wir 90 Tage nach dem Versand, danach bleibt nur die Zahl der Empfänger.
+- **Wer sieht es:** Ausgaben schreiben und versenden und die Liste der Empfänger sehen nur der Vorstand. Technisch haben auch die Admins Zugriff, die den Server betreuen.
+
 ### E-Mails
 
-Die Vereinsverwaltung schickt dir E-Mails, z. B. den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen sowie Nachrichten zu Vereinsterminen. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO).
+Die Vereinsverwaltung schickt dir E-Mails, z. B. den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen, Nachrichten zu Vereinsterminen sowie den Newsletter. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO), beim Newsletter wie oben beschrieben.
 
 ## 3. Website oe5xrx.org
 
 - **Hosting:** Die Website liegt bei GitHub Pages (GitHub Inc., USA). GitHub speichert beim Aufruf technische Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und abzusichern. Darauf haben wir keinen Zugriff. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren Website (Art. 6 Abs. 1 lit. f DSGVO).
 - **Termine:** Wenn du die Startseite aufrufst, lädt dein Browser die Liste der nächsten öffentlichen Termine von unserem Server verein.oe5xrx.org. Dabei sehen unser Server und Cloudflare (siehe [Hosting und Backups](#hosting-und-backups)) deine IP-Adresse und technische Merkmale deines Browsers. Es werden dafür keine Cookies gesetzt und nichts über die üblichen kurzen Server-Logs hinaus gespeichert. Rechtsgrundlage ist unser berechtigtes Interesse an einer aktuellen Website (Art. 6 Abs. 1 lit. f DSGVO).
+- **Newsletter:** Genauso lädt dein Browser beim Aufruf der Startseite die Titel der letzten Newsletter-Ausgaben von verein.oe5xrx.org, mit denselben Daten und derselben Rechtsgrundlage wie bei den Terminen. Anmelden kannst du dich nur auf verein.oe5xrx.org (siehe [Newsletter](#newsletter)); diese Website selbst nimmt keine E-Mail-Adressen entgegen.
 - **Kein Tracking:** Wir verwenden keine Analyse-Tools und keine Werbung, und wir selbst setzen keine Cookies. Die Schriften liefern wir selbst aus. Ob du das helle oder dunkle Design gewählt hast, merkt sich nur dein Browser (lokaler Speicher); das wird nicht übertragen.
 - **Diagramme:** Die Bibliothek für Diagramme (Mermaid) lädt dein Browser vom Dienst jsDelivr. Dabei sieht jsDelivr deine IP-Adresse. Rechtsgrundlage ist unser berechtigtes Interesse an einer funktionierenden Website (Art. 6 Abs. 1 lit. f DSGVO).
 
@@ -142,11 +155,11 @@ Willst du nur eine Pause machen, können wir dein Konto auch nur **deaktivieren*
 
 ## 7. Anbieter außerhalb der EU
 
-GitHub, Cloudflare (Verbindung zu unseren Apps, Backups, E-Mail-Weiterleitung und Spam-Schutz im Beitrittsformular) und die Push-Dienste von Google, Mozilla und Apple sind Unternehmen mit Sitz in den USA; auch jsDelivr arbeitet mit Rechenzentren weltweit. Dabei können Daten, vor allem deine IP-Adresse, in die USA gelangen. Wir stützen das auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework (Art. 45 DSGVO), soweit der Anbieter dort zertifiziert ist, sonst auf die Standardvertragsklauseln des Anbieters (Art. 46 DSGVO). OpenStreetMap (Nominatim und Kartenkacheln) wird von der OpenStreetMap Foundation im Vereinigten Königreich betrieben; dafür gibt es einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
+GitHub, Cloudflare (Verbindung zu unseren Apps, Backups, E-Mail-Weiterleitung und Spam-Schutz im Beitritts- und Newsletter-Formular) und die Push-Dienste von Google, Mozilla und Apple sind Unternehmen mit Sitz in den USA; auch jsDelivr arbeitet mit Rechenzentren weltweit. Dabei können Daten, vor allem deine IP-Adresse, in die USA gelangen. Wir stützen das auf den Angemessenheitsbeschluss der EU-Kommission zum EU-US Data Privacy Framework (Art. 45 DSGVO), soweit der Anbieter dort zertifiziert ist, sonst auf die Standardvertragsklauseln des Anbieters (Art. 46 DSGVO). OpenStreetMap (Nominatim und Kartenkacheln) wird von der OpenStreetMap Foundation im Vereinigten Königreich betrieben; dafür gibt es einen Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
 
 ## 8. Deine Rechte
 
-Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Push-Benachrichtigungen) kannst du jederzeit widerrufen. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist und dein Login mit deinem Mitgliedsdatensatz verknüpft ist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich exportieren; der Export bleibt auch bei einer Sperre wegen Zahlungsrückstand möglich.
+Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch gegen Verarbeitungen, die auf unserem berechtigten Interesse beruhen. Eine Einwilligung (Newsletter ohne Mitgliedschaft, Push-Benachrichtigungen) kannst du jederzeit widerrufen, beim Newsletter einfach über den Abmelde-Link. Schreib dazu an [info@oe5xrx.org](mailto:info@oe5xrx.org). Solange du Mitglied bist und dein Login mit deinem Mitgliedsdatensatz verknüpft ist, kannst du deine Daten aus der Vereinsverwaltung auch selbst im Mitgliederbereich exportieren; der Export bleibt auch bei einer Sperre wegen Zahlungsrückstand möglich.
 
 Nicht sofort löschen können wir, was wir gesetzlich aufbewahren müssen (Buchhaltung, 7 Jahre) oder für den Nachweis gegenüber der Fernmeldebehörde weiter brauchen (Betriebsprotokoll, 12 Monate).
 
@@ -156,4 +169,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 5, gültig ab 13. Dezember 2026.
+Version 6, gültig ab 25. Dezember 2026.
