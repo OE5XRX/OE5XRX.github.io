@@ -6,6 +6,10 @@ favicon_ico: /favicon.ico
 color_scheme: oe5xrx
 logo: "/assets/oe5xrx-logo.svg"
 
+nav_external_links:
+  - title: Newsletter
+    url: https://verein.oe5xrx.org/newsletter/
+
 mermaid:
   version: "11.3.0"
 

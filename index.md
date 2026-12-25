@@ -19,6 +19,12 @@ Stand: November 2026
 
 {% include termine_baustein.html %}
 
+## Newsletter
+
+Neuigkeiten aus dem Verein schicken wir per E-Mail. Abonnieren kann jeder, Mitglieder bekommen den Newsletter automatisch.
+
+{% include newsletter_baustein.html %}
+
 ## Einstiege
 
 - **Mitmachen:** Infos für Mitglieder und Interessierte findest du unter [Mitglieder](docs/mitglieder).

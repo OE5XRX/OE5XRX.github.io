@@ -1,0 +1,62 @@
+/* "Newsletter" auf der Startseite, im Stil der Terminliste (termine.css).
+   Farben kommen aus dem Theme (hell/dunkel): nur Deckkraft und halbtransparente
+   Linien, keine festen Farbwerte. */
+
+.newsletter {
+  margin: 0.75rem 0 0.5rem;
+}
+
+.newsletter .newsletter__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.newsletter__list > .newsletter__item {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  column-gap: 1.25rem;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.6rem 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+.newsletter__list > .newsletter__item::before {
+  content: none;
+}
+
+.newsletter__list > .newsletter__item:last-child {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+.newsletter__when {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.newsletter__title,
+.newsletter__note {
+  margin: 0;
+}
+
+.newsletter__title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.newsletter__note {
+  opacity: 0.85;
+}
+
+.newsletter__links {
+  margin-top: 0.5rem;
+  font-size: 0.875em;
+}
+
+@media (max-width: 31.25rem) {
+  .newsletter__list > .newsletter__item {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+}
