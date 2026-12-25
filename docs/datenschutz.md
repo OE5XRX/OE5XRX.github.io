@@ -77,7 +77,7 @@ Mitglieder und Beiträge verwalten wir in einer eigenen App, der Vereinsverwaltu
 
 ### E-Mails
 
-Die Vereinsverwaltung schickt dir E-Mails, z. B. deine Login-Codes und Hinweise zu neuen Anmeldungen (siehe Abschnitt 5), den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen, Nachrichten zu Vereinsterminen sowie den Newsletter. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO), beim Newsletter wie oben beschrieben und bei den Hinweisen zu neuen Anmeldungen unser berechtigtes Interesse an der Sicherheit deines Kontos (Art. 6 Abs. 1 lit. f DSGVO, siehe Abschnitt 5).
+Die Vereinsverwaltung schickt dir E-Mails, z. B. deine Login-Codes und Hinweise zu neuen Anmeldungen (siehe Abschnitt 5), den Bestätigungslink zum Beitritt, Zahlungsaufforderungen, Erinnerungen und Mahnungen (jeweils mit PDF), Zahlungsbestätigungen, Nachrichten zu Vereinsterminen sowie den Newsletter. Der Versand läuft wie beim station-manager über Brevo (Sendinblue SAS, Frankreich); Brevo ist dafür unser Auftragsverarbeiter. Brevo zählt Öffnungen und Klicks unserer E-Mails nur anonymisiert, also ohne sie einer E-Mail-Adresse oder IP-Adresse zuzuordnen; wir sehen nur Gesamtzahlen. Rechtsgrundlage ist die Mitgliedschaft bzw. dein Beitrittsantrag (Art. 6 Abs. 1 lit. b DSGVO), beim Newsletter wie oben beschrieben und bei den Hinweisen zu neuen Anmeldungen unser berechtigtes Interesse an der Sicherheit deines Kontos (Art. 6 Abs. 1 lit. f DSGVO, siehe Abschnitt 5).
 
 ## 3. Website oe5xrx.org
 
@@ -206,4 +206,4 @@ Wir treffen keine automatisierten Entscheidungen über dich und erstellen keine 
 
 ---
 
-Version 7, gültig ab TT. MMMM JJJJ (Umstellung des Logins).
+Version 7, gültig ab 25. Dezember 2026.
